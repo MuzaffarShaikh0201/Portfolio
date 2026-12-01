@@ -22,6 +22,13 @@ export const SITE = {
 		"Architecting digital experiences with precision and elegance. Building the future of the web, one node at a time.",
 } as const;
 
+export const RESUME = {
+	// `?download=` makes Supabase send the file as an attachment; the HTML
+	// `download` attribute alone is ignored for cross-origin URLs.
+	url: "https://ejguwcpjzfqdhaoisuaf.supabase.co/storage/v1/object/public/default/portfolio/Muzaffar_Ali_Shaikh_Resume.pdf?download=Muzaffar_Ali_Shaikh_Resume.pdf",
+	fileName: "Muzaffar_Ali_Shaikh_Resume.pdf",
+} as const;
+
 export const NAV_LINKS = [
 	{ id: "home", label: "Home" },
 	{ id: "about", label: "About" },

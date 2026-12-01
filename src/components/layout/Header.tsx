@@ -1,6 +1,7 @@
 import { useState } from "react";
+import { MdOutlineFileDownload } from "react-icons/md";
 import { cn } from "../../lib/cn";
-import { NAV_LINKS, SITE } from "../../data/content";
+import { NAV_LINKS, RESUME, SITE } from "../../data/content";
 import { useActiveSection } from "../../hooks/useActiveSection";
 import { ThemeToggle } from "../ui/ThemeToggle";
 
@@ -50,6 +51,24 @@ export function Header() {
 
 					<div className="flex items-center gap-2 md:gap-4">
 						<ThemeToggle />
+						<a
+							href={RESUME.url}
+							download={RESUME.fileName}
+							className={cn(
+								"inline-flex items-center gap-1.5 rounded-md bg-primary p-2 text-on-primary sm:px-4",
+								"font-headline text-sm font-bold tracking-tight",
+								"transition-smooth hover:opacity-90 active:scale-95",
+								"focus-visible:outline focus-visible:outline-offset-2 focus-visible:outline-primary",
+							)}
+							aria-label="Download resume (PDF)"
+							title="Download resume (PDF)"
+						>
+							<MdOutlineFileDownload
+								className="h-5 w-5 shrink-0"
+								aria-hidden
+							/>
+							<span className="hidden sm:inline">Resume</span>
+						</a>
 						<button
 							type="button"
 							className="rounded-lg p-2 text-(--ds-nav-link-idle) transition-smooth hover:text-(--ds-nav-link-hover) md:hidden"

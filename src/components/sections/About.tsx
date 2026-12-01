@@ -1,8 +1,9 @@
+import { MdOutlineFileDownload } from "react-icons/md";
 import { MotionSection } from "../ui/MotionSection";
 import { DecorAsterisk } from "../ui/DecorAsterisk";
 import { TerminalPortraitPlaceholder } from "../ui/TerminalPortraitPlaceholder";
 import { StackTag } from "../ui/StackTag";
-import { EXPERTISE } from "../../data/content";
+import { EXPERTISE, RESUME } from "../../data/content";
 
 export function About() {
 	return (
@@ -51,7 +52,20 @@ export function About() {
 									placed.
 								</p>
 							</div>
-							<div className="pt-6 sm:pt-8">
+							<div className="pt-8">
+								<a
+									href={RESUME.url}
+									download={RESUME.fileName}
+									className="btn-primary gap-2"
+								>
+									<MdOutlineFileDownload
+										className="h-5 w-5 shrink-0"
+										aria-hidden
+									/>
+									Download Resume
+								</a>
+							</div>
+							<div className="pt-8 sm:pt-10">
 								<h3 className="section-eyebrow mb-6">
 									Expertise Stack
 								</h3>
